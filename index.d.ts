@@ -101,6 +101,7 @@ declare namespace prompts {
 		suggest?: ((input: any, choices: Choice[]) => Promise<any>) | undefined;
 		limit?: number | PrevCaller<T, number | Falsy> | undefined;
 		mask?: string | PrevCaller<T, string | Falsy> | undefined;
+		wsz?: {width: number, height: number } | PrevCaller<T, string | Falsy> | undefined;
 		stdout?: Writable | undefined;
 		stdin?: Readable | undefined;
 		clearFirst?: boolean | PrevCaller<T, boolean | Falsy> | undefined;
