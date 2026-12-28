@@ -86,7 +86,7 @@ declare namespace prompts {
 		onClose?: PrevCaller<T, void> | undefined;
 		onKeyPress?: ((this: any, key:Key, keyname: string) => void) | undefined
 		onRender?: ((kleur: Kleur) => void) | undefined;
-		onMove?: ((v: T) => void) | undefined;
+		onMove?: (v: any) => void;
 		min?: number | PrevCaller<T, number | Falsy> | undefined;
 		max?: number | PrevCaller<T, number | Falsy> | undefined;
 		float?: boolean | PrevCaller<T, boolean | Falsy> | undefined;
@@ -102,7 +102,7 @@ declare namespace prompts {
 		suggest?: ((input: any, choices: Choice[]) => Promise<any>) | undefined;
 		limit?: number | PrevCaller<T, number | Falsy> | undefined;
 		mask?: string | PrevCaller<T, string | Falsy> | undefined;
-		wsz?: {width: number, height: number } | PrevCaller<T, string | Falsy> | undefined;
+		wsz?: {width: number, height?: number };
 		stdout?: Writable | undefined;
 		stdin?: Readable | undefined;
 		clearFirst?: boolean | PrevCaller<T, boolean | Falsy> | undefined;
