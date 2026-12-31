@@ -86,6 +86,7 @@ declare namespace prompts {
 		onClose?: PrevCaller<T, void> | undefined;
 		onKeyPress?: ((this: any, key:Key, keyname: string) => void) | undefined
 		onRender?: ((kleur: Kleur) => void) | undefined;
+		onWINCH?: () => void;
 		onMove?: (v: any) => void;
 		min?: number | PrevCaller<T, number | Falsy> | undefined;
 		max?: number | PrevCaller<T, number | Falsy> | undefined;
